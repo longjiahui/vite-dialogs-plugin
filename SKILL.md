@@ -1,3 +1,8 @@
+---
+name: vite-dialogs-plugin
+description: Create dialog and drawer components with @anfo/vite-dialogs-plugin. Covers the runtime API (useDialogContext, DialogExposed, createDialogExpose, configureDialogs), typed resolve/reject flows, drawers, and opening dialogs via virtual:dialogs. Use when building or editing dialog components in projects using this plugin.
+---
+
 # Skill Guide — Creating Dialog Components
 
 This guide shows every pattern for building dialog and drawer components that work with `@anfo/vite-dialogs-plugin`. All types and composables are imported directly from the package — no manual `Dialog.vue` setup needed.
